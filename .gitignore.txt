@@ -1,0 +1,28 @@
+# Visual Studio build folders
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.db
+*.log
+
+# NuGet
+packages/
+*.nupkg
+
+# Rider/IDE stuff
+.idea/
+
+# Build output
+out/
+publish/
+
+# Misc
+*.pdb
+*.exe
+*.dll
+*.zip
+*.userprefs
+*.tmp
